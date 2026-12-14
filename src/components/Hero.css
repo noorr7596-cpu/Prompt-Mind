@@ -1,0 +1,154 @@
+
+/* HERO SECTION */
+
+.hero {
+  width: 100%;
+  min-height: 550px;
+  background: #f8f7ef;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 55px 6%;
+  overflow: hidden;
+  gap: 30px;
+}
+
+/* LEFT CONTENT */
+
+.hero-content {
+  flex: 1;
+  max-width: 570px;
+}
+
+.hero-tag {
+  display: inline-block;
+  background: #e4edcf;
+  color: #174c30;
+  padding: 8px 17px;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.hero-content h1 {
+  font-size: clamp(42px, 5vw, 66px);
+  line-height: 1.08;
+  color: #101820;
+  font-weight: 800;
+  margin-bottom: 22px;
+}
+
+.hero-content h1 span {
+  color: #08713d;
+  white-space: nowrap;
+}
+
+.hero-content p {
+  max-width: 490px;
+  color: #4c5550;
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+/* BUTTONS */
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.hero-btn-primary,
+.hero-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 22px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.hero-btn-primary {
+  background: #064b2d;
+  color: white;
+}
+
+.hero-btn-primary:hover {
+  background: #08713d;
+  transform: translateY(-3px);
+}
+
+.hero-btn-secondary {
+  border: 1px solid #a5aa9c;
+  color: #174c30;
+  background: transparent;
+}
+
+.hero-btn-secondary:hover {
+  background: #e8eddf;
+}
+
+/* RIGHT IMAGE */
+
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 600px;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  object-fit: contain;
+  transform: scaleX(-1);
+}
+
+/* TABLET & MOBILE */
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 55px 6% 30px;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-content p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-image {
+    width: 100%;
+  }
+
+  .hero-image img {
+    max-width: 450px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-content h1 {
+    font-size: 40px;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+  }
+}

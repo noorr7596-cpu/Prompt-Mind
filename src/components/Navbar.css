@@ -1,0 +1,400 @@
+
+/* =========================
+   NAVBAR BASE
+========================= */
+
+.navbar {
+  width: 100%;
+  min-height: 78px;
+  padding: 12px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+
+  background: #FAF9F4;
+  font-family: Arial, sans-serif;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #101820;
+  flex-shrink: 0;
+}
+
+.logo-icon {
+  font-size: 36px;
+}
+
+.logo-text h2 {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.logo-text span {
+  font-size: 11px;
+  color: #333;
+}
+
+/* =========================
+   NAVIGATION LINKS
+========================= */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.nav-links > a,
+.dropdown-toggle {
+  text-decoration: none;
+  color: #101820;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: 0.3s;
+}
+
+.nav-links > a:hover,
+.dropdown-toggle:hover {
+  color: #08713D;
+}
+
+/* ACTIVE NAVIGATION */
+
+.nav-links > a.active,
+.nav-links .dropdown-toggle.active {
+  background: #064B2D;
+  color: #FFFFFF;
+  padding: 10px 17px;
+  border-radius: 25px;
+}
+
+.nav-links > a.active:hover,
+.nav-links .dropdown-toggle.active:hover {
+  color: #FFFFFF;
+}
+
+/* =========================
+   COURSES DROPDOWN
+========================= */
+
+.nav-dropdown {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.dropdown-toggle {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.dropdown-toggle span {
+  margin-left: 3px;
+}
+
+.dropdown-arrow {
+  background: transparent;
+  border: none;
+  color: #101820;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 5px 3px;
+  margin-left: 2px;
+}
+
+.dropdown-arrow:hover {
+  color: #08713D;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 35px;
+  left: 0;
+  min-width: 215px;
+  padding: 10px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.dropdown-menu.show {
+  display: flex;
+  flex-direction: column;
+}
+
+.dropdown-menu a {
+  padding: 12px;
+  border-radius: 6px;
+  color: #101820;
+  font-size: 13px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.dropdown-menu a:hover {
+  background: #EAF3E9;
+  color: #064B2D;
+}
+
+/* =========================
+   RIGHT ACTIONS
+========================= */
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
+/* =========================
+   SEARCH
+========================= */
+
+.search-wrapper {
+  position: relative;
+}
+
+.search-btn {
+  width: 43px;
+  height: 43px;
+  border: none;
+  border-radius: 50%;
+  background: white;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-btn:hover {
+  background: #EAF3E9;
+}
+
+.search-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+.search-panel {
+  position: absolute;
+  top: 55px;
+  right: 0;
+  width: 260px;
+  padding: 12px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.14);
+}
+
+.search-panel input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  outline: none;
+  font-size: 13px;
+}
+
+.search-panel input:focus {
+  border-color: #064B2D;
+}
+
+.search-results {
+  display: flex;
+  flex-direction: column;
+  margin-top: 8px;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.search-results a {
+  text-decoration: none;
+  color: #101820;
+  font-size: 13px;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.search-results a:hover {
+  background: #EAF3E9;
+  color: #064B2D;
+}
+
+.search-results p {
+  font-size: 13px;
+  color: #777;
+  padding: 10px;
+}
+
+/* =========================
+   START LEARNING BUTTON
+========================= */
+
+.start-btn {
+  text-decoration: none;
+  background: #F5C64C;
+  color: #101820;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 14px 20px;
+  border-radius: 30px;
+  white-space: nowrap;
+  transition: 0.3s;
+}
+
+.start-btn:hover {
+  background: #E9B52F;
+  transform: translateY(-2px);
+}
+
+.start-btn span {
+  margin-left: 5px;
+}
+
+/* =========================
+   MOBILE MENU BUTTON
+========================= */
+
+.menu-toggle {
+  display: none;
+  border: none;
+  background: #064B2D;
+  color: white;
+  padding: 9px 12px;
+  border-radius: 7px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* =========================
+   TABLET RESPONSIVE
+========================= */
+
+@media (max-width: 1050px) {
+  .navbar {
+    padding: 12px 3%;
+    gap: 12px;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links > a,
+  .dropdown-toggle {
+    font-size: 12px;
+  }
+
+  .start-btn {
+    padding: 12px 14px;
+  }
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 850px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 22px 5%;
+    background: #FAF9F4;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-dropdown {
+    width: 100%;
+  }
+
+  .dropdown-menu {
+    display: none;
+    position: static;
+    width: 100%;
+    margin-top: 10px;
+    box-shadow: none;
+    background: #F0EFE8;
+  }
+
+  .dropdown-menu.show {
+    display: flex;
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 12px 4%;
+    gap: 8px;
+  }
+
+  .logo {
+    gap: 6px;
+  }
+
+  .logo-icon {
+    font-size: 29px;
+  }
+
+  .logo-text h2 {
+    font-size: 16px;
+  }
+
+  .logo-text span {
+    font-size: 9px;
+  }
+
+  .nav-actions {
+    gap: 8px;
+  }
+
+  .search-btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .start-btn {
+    display: none;
+  }
+
+  .search-panel {
+    right: -45px;
+    width: 230px;
+  }
+}
