@@ -9,6 +9,10 @@ import About from "./components/About";
 import WebDevelopment from "./pages/WebDevelopment";
 import WhyChooseUs from "./components/WhyChooseUs";
 import Instructors from "./components/Instructors";
+import Pricing from "./components/Pricing";
+import Blog from "./components/Blog";
+import Contact from "./components/Contact";
+import Footer from "./components/Footer";
 function Home() {
   return (
     <>
@@ -18,6 +22,9 @@ function Home() {
       <About />
       <WhyChooseUs />
       <Instructors />
+      <Pricing />
+      <Blog />
+      <Contact />
     </>
   );
 }
@@ -26,7 +33,8 @@ function App() {
   return (
     <BrowserRouter>
       <Navbar />
-<div className="navbar-spacer"></div>
+      <div className="navbar-spacer"></div>
+
       <Routes>
         <Route path="/" element={<Home />} />
         <Route
@@ -34,6 +42,8 @@ function App() {
           element={<WebDevelopment />}
         />
       </Routes>
+
+      <Footer />
     </BrowserRouter>
   );
 }

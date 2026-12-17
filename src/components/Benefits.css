@@ -8,13 +8,14 @@
 }
 
 .benefits-container {
+  width: 100%;
   max-width: 1200px;
   margin: 0 auto;
   background: #ffffff;
   border-radius: 18px;
   padding: 22px 15px;
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   align-items: center;
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
 }
@@ -22,8 +23,9 @@
 /* INDIVIDUAL BENEFIT */
 
 .benefit-card {
+  min-width: 0;
   text-align: center;
-  padding: 5px 10px;
+  padding: 10px;
   border-right: 1px solid #e5e5df;
 }
 
@@ -47,22 +49,22 @@
   font-size: 12px;
   color: #68716b;
   margin: 0;
+  line-height: 1.5;
 }
 
 /* TABLET */
 
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .benefits-container {
-    grid-template-columns: repeat(2, 1fr);
-    row-gap: 20px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .benefit-card {
+  .benefit-card:last-child {
+    grid-column: 1 / -1;
+    width: 50%;
+    justify-self: center;
     border-right: none;
-  }
-
-  .benefit-card:nth-child(odd) {
-    border-right: 1px solid #e5e5df;
+    border-bottom: none;
   }
 }
 
@@ -70,11 +72,21 @@
 
 @media (max-width: 480px) {
   .benefits-section {
-    padding: 15px 4%;
+    padding: 12px 4% 25px;
   }
 
   .benefits-container {
-    padding: 18px 8px;
+    border-radius: 15px;
+    padding: 10px 6px;
+  }
+
+  .benefit-card {
+    padding: 14px 5px;
+  }
+
+  .benefit-icon {
+    font-size: 23px;
+    margin-bottom: 6px;
   }
 
   .benefit-card h3 {
@@ -82,6 +94,6 @@
   }
 
   .benefit-card p {
-    font-size: 11px;
+    font-size: 10px;
   }
 }

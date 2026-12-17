@@ -1,0 +1,275 @@
+
+/* PRICING SECTION */
+
+.pricing-section {
+  width: 100%;
+  padding: 90px 5%;
+  background: #FAF9F4;
+  font-family: Arial, sans-serif;
+}
+
+.pricing-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* SECTION HEADING */
+
+.pricing-heading {
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.pricing-heading span {
+  color: #00866A;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.pricing-heading h2 {
+  font-size: 36px;
+  line-height: 1.3;
+  color: #172B4D;
+  margin: 15px 0;
+}
+
+.pricing-heading p {
+  color: #626B70;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* PRICING GRID */
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  align-items: stretch;
+}
+
+/* PRICING CARD */
+
+.pricing-card {
+  min-width: 0;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 16px;
+  padding: 35px 28px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  transition: 0.3s ease;
+}
+
+.pricing-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.popular-plan {
+  border: 2px solid #00866A;
+  box-shadow: 0 10px 30px rgba(0, 134, 106, 0.10);
+}
+
+.popular-label {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #00866A;
+  color: white;
+  padding: 7px 18px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* PLAN DETAILS */
+
+.pricing-card h3 {
+  color: #172B4D;
+  font-size: 22px;
+  line-height: 1.35;
+  margin-bottom: 20px;
+}
+
+.pricing-price {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 15px;
+}
+
+.pricing-price strong {
+  color: #00866A;
+  font-size: 38px;
+}
+
+.pricing-price span {
+  color: #626B70;
+  font-size: 13px;
+}
+
+.pricing-card > p {
+  color: #626B70;
+  font-size: 14px;
+  line-height: 1.7;
+  min-height: 48px;
+}
+
+.pricing-divider {
+  width: 100%;
+  height: 1px;
+  flex-shrink: 0;
+  background: #E5E7EB;
+  margin: 25px 0;
+}
+
+/* FEATURES LIST */
+
+.pricing-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 30px;
+  flex-grow: 1;
+}
+
+.pricing-card li {
+  color: #485563;
+  font-size: 14px;
+  margin-bottom: 17px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  line-height: 1.5;
+}
+
+.pricing-card li span {
+  color: #00866A;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+/* PRICING BUTTON */
+
+.pricing-button {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #00866A;
+  border-radius: 8px;
+  background: transparent;
+  color: #00866A;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.pricing-button:hover,
+.popular-plan .pricing-button {
+  background: #00866A;
+  color: #FFFFFF;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+  .pricing-section {
+    padding: 70px 5%;
+  }
+
+  .pricing-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .pricing-card {
+    padding: 30px 22px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .pricing-section {
+    padding: 50px 5%;
+  }
+
+  .pricing-heading {
+    margin-bottom: 35px;
+  }
+
+  .pricing-heading span {
+    font-size: 12px;
+  }
+
+  .pricing-heading h2 {
+    font-size: 28px;
+    margin: 12px 0;
+  }
+
+  .pricing-heading p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .pricing-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .pricing-card {
+    width: 100%;
+    padding: 30px 22px;
+    border-radius: 14px;
+  }
+
+  .pricing-card h3 {
+    font-size: 20px;
+  }
+
+  .pricing-price strong {
+    font-size: 34px;
+  }
+
+  .pricing-card > p {
+    font-size: 13px;
+    min-height: auto;
+  }
+
+  .pricing-card li {
+    font-size: 13px;
+    margin-bottom: 14px;
+  }
+
+  .pricing-button {
+    padding: 13px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+  .pricing-section {
+    padding: 40px 4%;
+  }
+
+  .pricing-heading h2 {
+    font-size: 25px;
+  }
+
+  .pricing-card {
+    padding: 27px 18px;
+  }
+
+  .pricing-price strong {
+    font-size: 31px;
+  }
+}

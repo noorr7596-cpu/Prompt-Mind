@@ -1,0 +1,2605 @@
+<!DOCTYPE html>
+<!-- saved from url=(0030)http://localhost:5173/#pricing -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <script type="module">import { injectIntoGlobalHook } from "/@react-refresh";
+injectIntoGlobalHook(window);
+window.$RefreshReg$ = () => {};
+window.$RefreshSig$ = () => (type) => type;</script>
+
+    <script type="module" src="./prompt-minds_files/client"></script>
+
+    
+    <link rel="icon" type="image/svg+xml" href="http://localhost:5173/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>prompt-minds</title>
+  <style type="text/css" data-vite-dev-id="C:/Users/MR/Desktop/Prompt-Minds-Website/prompt-minds/src/index.css">
+/* Global Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+  width: 100%;
+}
+
+body {
+  width: 100%;
+  min-width: 320px;
+  background: #FAF9F4;
+  color: #101820;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Responsive Media */
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Common Section Settings */
+
+section {
+  width: 100%;
+  scroll-margin-top: 90px;
+}
+
+/* Form Elements */
+
+input,
+textarea,
+button,
+select {
+  font: inherit;
+  max-width: 100%;
+}
+
+/* Responsive Typography */
+
+h1,
+h2,
+h3,
+p {
+  overflow-wrap: break-word;
+}
+
+/* Mobile Adjustments */
+
+@media (max-width: 600px) {
+  html {
+    scroll-padding-top: 75px;
+  }
+
+  section {
+    scroll-margin-top: 75px;
+  }
+}
+</style><style type="text/css" data-vite-dev-id="C:/Users/MR/Desktop/Prompt-Minds-Website/prompt-minds/src/components/Navbar.css">
+/* =========================
+   NAVBAR BASE
+========================= */
+
+.navbar {
+  width: 100%;
+  min-height: 78px;
+  padding: 12px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+
+  background: #FAF9F4;
+  font-family: Arial, sans-serif;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #101820;
+  flex-shrink: 0;
+}
+
+.logo-icon {
+  font-size: 36px;
+}
+
+.logo-text h2 {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.logo-text span {
+  font-size: 11px;
+  color: #333;
+}
+
+/* =========================
+   NAVIGATION LINKS
+========================= */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.nav-links > a,
+.dropdown-toggle {
+  text-decoration: none;
+  color: #101820;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: 0.3s;
+}
+
+.nav-links > a:hover,
+.dropdown-toggle:hover {
+  color: #08713D;
+}
+
+/* ACTIVE NAVIGATION */
+
+.nav-links > a.active,
+.nav-links .dropdown-toggle.active {
+  background: #064B2D;
+  color: #FFFFFF;
+  padding: 10px 17px;
+  border-radius: 25px;
+}
+
+.nav-links > a.active:hover,
+.nav-links .dropdown-toggle.active:hover {
+  color: #FFFFFF;
+}
+
+/* =========================
+   COURSES DROPDOWN
+========================= */
+
+.nav-dropdown {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.dropdown-toggle {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.dropdown-toggle span {
+  margin-left: 3px;
+}
+
+.dropdown-arrow {
+  background: transparent;
+  border: none;
+  color: #101820;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 5px 3px;
+  margin-left: 2px;
+}
+
+.dropdown-arrow:hover {
+  color: #08713D;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 35px;
+  left: 0;
+  min-width: 215px;
+  padding: 10px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.dropdown-menu.show {
+  display: flex;
+  flex-direction: column;
+}
+
+.dropdown-menu a {
+  padding: 12px;
+  border-radius: 6px;
+  color: #101820;
+  font-size: 13px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.dropdown-menu a:hover {
+  background: #EAF3E9;
+  color: #064B2D;
+}
+
+/* =========================
+   RIGHT ACTIONS
+========================= */
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
+/* =========================
+   SEARCH
+========================= */
+
+.search-wrapper {
+  position: relative;
+}
+
+.search-btn {
+  width: 43px;
+  height: 43px;
+  border: none;
+  border-radius: 50%;
+  background: white;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-btn:hover {
+  background: #EAF3E9;
+}
+
+.search-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+.search-panel {
+  position: absolute;
+  top: 55px;
+  right: 0;
+  width: 260px;
+  padding: 12px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.14);
+}
+
+.search-panel input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  outline: none;
+  font-size: 13px;
+}
+
+.search-panel input:focus {
+  border-color: #064B2D;
+}
+
+.search-results {
+  display: flex;
+  flex-direction: column;
+  margin-top: 8px;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.search-results a {
+  text-decoration: none;
+  color: #101820;
+  font-size: 13px;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.search-results a:hover {
+  background: #EAF3E9;
+  color: #064B2D;
+}
+
+.search-results p {
+  font-size: 13px;
+  color: #777;
+  padding: 10px;
+}
+
+/* =========================
+   START LEARNING BUTTON
+========================= */
+
+.start-btn {
+  text-decoration: none;
+  background: #F5C64C;
+  color: #101820;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 14px 20px;
+  border-radius: 30px;
+  white-space: nowrap;
+  transition: 0.3s;
+}
+
+.start-btn:hover {
+  background: #E9B52F;
+  transform: translateY(-2px);
+}
+
+.start-btn span {
+  margin-left: 5px;
+}
+
+/* =========================
+   MOBILE MENU BUTTON
+========================= */
+
+.menu-toggle {
+  display: none;
+  border: none;
+  background: #064B2D;
+  color: white;
+  padding: 9px 12px;
+  border-radius: 7px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* =========================
+   TABLET RESPONSIVE
+========================= */
+
+@media (max-width: 1050px) {
+  .navbar {
+    padding: 12px 3%;
+    gap: 12px;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links > a,
+  .dropdown-toggle {
+    font-size: 12px;
+  }
+
+  .start-btn {
+    padding: 12px 14px;
+  }
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 850px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 22px 5%;
+    background: #FAF9F4;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-dropdown {
+    width: 100%;
+  }
+
+  .dropdown-menu {
+    display: none;
+    position: static;
+    width: 100%;
+    margin-top: 10px;
+    box-shadow: none;
+    background: #F0EFE8;
+  }
+
+  .dropdown-menu.show {
+    display: flex;
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 12px 4%;
+    gap: 8px;
+  }
+
+  .logo {
+    gap: 6px;
+  }
+
+  .logo-icon {
+    font-size: 29px;
+  }
+
+  .logo-text h2 {
+    font-size: 16px;
+  }
+
+  .logo-text span {
+    font-size: 9px;
+  }
+
+  .nav-actions {
+    gap: 8px;
+  }
+
+  .search-btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .start-btn {
+    display: none;
+  }
+
+  .search-panel {
+    right: -45px;
+    width: 230px;
+  }
+}
+</style><style type="text/css" data-vite-dev-id="C:/Users/MR/Desktop/Prompt-Minds-Website/prompt-minds/src/components/Hero.css">
+/* HERO SECTION */
+
+.hero {
+  width: 100%;
+  min-height: 550px;
+  background: #f8f7ef;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 55px 6%;
+  overflow: hidden;
+  gap: 30px;
+}
+
+/* LEFT CONTENT */
+
+.hero-content {
+  flex: 1 1 50%;
+  max-width: 570px;
+  min-width: 0;
+}
+
+.hero-tag {
+  display: inline-block;
+  background: #e4edcf;
+  color: #174c30;
+  padding: 8px 17px;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.hero-content h1 {
+  font-size: clamp(36px, 5vw, 66px);
+  line-height: 1.08;
+  color: #101820;
+  font-weight: 800;
+  margin-bottom: 22px;
+}
+
+.hero-content h1 span {
+  color: #08713d;
+  white-space: normal;
+}
+
+.hero-content p {
+  max-width: 490px;
+  color: #4c5550;
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+/* BUTTONS */
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.hero-btn-primary,
+.hero-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 22px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.hero-btn-primary {
+  background: #064b2d;
+  color: white;
+}
+
+.hero-btn-primary:hover {
+  background: #08713d;
+  transform: translateY(-3px);
+}
+
+.hero-btn-secondary {
+  border: 1px solid #a5aa9c;
+  color: #174c30;
+  background: transparent;
+}
+
+.hero-btn-secondary:hover {
+  background: #e8eddf;
+}
+
+/* RIGHT IMAGE */
+
+.hero-image {
+  flex: 1 1 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 600px;
+  min-width: 0;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  object-fit: contain;
+  transform: scaleX(-1);
+  display: block;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+  .hero {
+    padding: 50px 5%;
+    gap: 20px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(36px, 5vw, 48px);
+  }
+
+  .hero-image img {
+    max-width: 450px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    min-height: auto;
+    padding: 55px 6% 35px;
+    gap: 25px;
+  }
+
+  .hero-content {
+    width: 100%;
+    max-width: 550px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(34px, 7vw, 44px);
+    line-height: 1.15;
+  }
+
+  .hero-content p {
+    font-size: 15px;
+    margin: 0 auto 25px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-image {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .hero-image img {
+    width: 100%;
+    max-width: 400px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 40px 5% 25px;
+    gap: 20px;
+  }
+
+  .hero-tag {
+    font-size: 11px;
+    padding: 7px 13px;
+  }
+
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .hero-buttons {
+    gap: 10px;
+  }
+
+  .hero-btn-primary,
+  .hero-btn-secondary {
+    padding: 12px 17px;
+    font-size: 13px;
+  }
+
+  .hero-image img {
+    max-width: 340px;
+  }
+}
+</style><style type="text/css" data-vite-dev-id="C:/Users/MR/Desktop/Prompt-Minds-Website/prompt-minds/src/components/Benefits.css">
+/* BENEFITS SECTION */
+
+.benefits-section {
+  width: 100%;
+  padding: 20px 5% 35px;
+  background: #f8f7ef;
+}
+
+.benefits-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 22px 15px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* INDIVIDUAL BENEFIT */
+
+.benefit-card {
+  min-width: 0;
+  text-align: center;
+  padding: 10px;
+  border-right: 1px solid #e5e5df;
+}
+
+.benefit-card:last-child {
+  border-right: none;
+}
+
+.benefit-icon {
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.benefit-card h3 {
+  font-size: 14px;
+  color: #101820;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.benefit-card p {
+  font-size: 12px;
+  color: #68716b;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .benefits-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .benefit-card:last-child {
+    grid-column: 1 / -1;
+    width: 50%;
+    justify-self: center;
+    border-right: none;
+    border-bottom: none;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  .benefits-section {
+    padding: 12px 4% 25px;
+  }
+
+  .benefits-container {
+    border-radius: 15px;
+    padding: 10px 6px;
+  }
+
+  .benefit-card {
+    padding: 14px 5px;
+  }
+
+  .benefit-icon {
+    font-size: 23px;
+    margin-bottom: 6px;
+  }
+
+  .benefit-card h3 {
+    font-size: 12px;
+  }
+
+  .benefit-card p {
+    font-size: 10px;
+  }
+}
+</style><style type="text/css" data-vite-dev-id="C:/Users/MR/Desktop/Prompt-Minds-Website/prompt-minds/src/components/Courses.css">
+/* COURSES SECTION */
+
+.courses-section {
+  width: 100%;
+  padding: 80px 6%;
+  background: #ffffff;
+}
+
+/* SECTION HEADING */
+
+.courses-heading {
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.courses-heading > span {
+  color: #08713d;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.courses-heading h2 {
+  color: #101820;
+  font-size: clamp(28px, 3vw, 38px);
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 12px 0;
+}
+
+.courses-heading p {
+  color: #68716b;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* COURSES GRID */
+
+.courses-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+/* COURSE CARD */
+
+.course-card {
+  min-width: 0;
+  background: #f8f7ef;
+  border: 1px solid #e9e9df;
+  border-radius: 16px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.course-icon {
+  width: 55px;
+  height: 55px;
+  flex-shrink: 0;
+  background: #e4edcf;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 27px;
+  margin-bottom: 20px;
+}
+
+.course-category {
+  color: #08713d;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.course-card h3 {
+  color: #101820;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.35;
+  margin-bottom: 12px;
+}
+
+.course-card p {
+  color: #68716b;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 22px;
+}
+
+.course-btn {
+  display: inline-block;
+  margin-top: auto;
+  background: #064b2d;
+  color: #ffffff;
+  padding: 11px 18px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.course-btn:hover {
+  background: #08713d;
+  transform: translateY(-2px);
+}
+
+/* SMALL DESKTOP & TABLET */
+
+@media (max-width: 1024px) {
+  .courses-section {
+    padding: 65px 5%;
+  }
+
+  .courses-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .course-card {
+    padding: 24px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .courses-section {
+    padding: 50px 5%;
+  }
+
+  .courses-heading {
+    margin-bottom: 30px;
+  }
+
+  .courses-heading h2 {
+    font-size: 28px;
+  }
+
+  .courses-heading p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .courses-container {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .course-card {
+    width: 100%;
+    padding: 22px;
+    border-radius: 14px;
+  }
+
+  .course-icon {
+    width: 48px;
+    height: 48px;
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+
+  .course-card h3 {
+    font-size: 18px;
+  }
+
+  .course-card p {
+    font-size: 13px;
+    margin-bottom: 18px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+  .courses-section {
+    padding: 40px 4%;
+  }
+
+  .courses-heading h2 {
+    font-size: 25px;
+  }
+
+  .course-card {
+    padding: 18px;
+  }
+}
+</style><style type="text/css" data-vite-dev-id="C:/Users/MR/Desktop/Prompt-Minds-Website/prompt-minds/src/components/About.css">
+/* ABOUT SECTION */
+
+.about-section {
+  width: 100%;
+  padding: 80px 8%;
+  background: #ffffff;
+}
+
+.about-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 60px;
+}
+
+/* ABOUT CONTENT */
+
+.about-content {
+  min-width: 0;
+}
+
+.about-label {
+  color: #08713D;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.about-content h2 {
+  font-size: 38px;
+  line-height: 1.3;
+  color: #101820;
+  margin: 18px 0;
+}
+
+.about-content h2 span {
+  color: #08713D;
+}
+
+.about-content p {
+  color: #626B70;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+.about-button {
+  background: #08713D;
+  color: #ffffff;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 25px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s ease;
+}
+
+.about-button:hover {
+  background: #064b2d;
+  transform: translateY(-2px);
+}
+
+/* ABOUT IMAGE */
+
+.about-image {
+  width: 100%;
+  min-width: 0;
+}
+
+.about-photo {
+  display: block;
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 20px;
+  transform: scaleX(-1);
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .about-section {
+    padding: 65px 5%;
+  }
+
+  .about-container {
+    gap: 30px;
+  }
+
+  .about-content h2 {
+    font-size: 30px;
+  }
+
+  .about-photo {
+    height: 300px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .about-section {
+    padding: 50px 5%;
+  }
+
+  .about-container {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+  }
+
+  .about-content {
+    width: 100%;
+  }
+
+  .about-content h2 {
+    font-size: 28px;
+    line-height: 1.3;
+    margin: 14px 0;
+  }
+
+  .about-content p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .about-label {
+    font-size: 12px;
+  }
+
+  .about-image {
+    width: 100%;
+  }
+
+  .about-photo {
+    width: 100%;
+    height: auto;
+    max-height: 380px;
+    object-fit: contain;
+    border-radius: 16px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+  .about-section {
+    padding: 40px 4%;
+  }
+
+  .about-content h2 {
+    font-size: 25px;
+  }
+}
+</style><style type="text/css" data-vite-dev-id="C:/Users/MR/Desktop/Prompt-Minds-Website/prompt-minds/src/components/WhyChooseUs.css">
+/* WHY CHOOSE US SECTION */
+
+.why-section {
+  width: 100%;
+  padding: 80px 8%;
+  background: #F8FAF9;
+}
+
+.why-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* SECTION HEADING */
+
+.why-heading {
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.why-heading span {
+  color: #08713D;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.why-heading h2 {
+  color: #101820;
+  font-size: 36px;
+  line-height: 1.3;
+  margin: 15px 0;
+}
+
+.why-heading p {
+  color: #626B70;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* WHY CHOOSE US GRID */
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* INDIVIDUAL CARDS */
+
+.why-card {
+  min-width: 0;
+  background: #FFFFFF;
+  padding: 30px 22px;
+  border-radius: 15px;
+  border: 1px solid #E8EEEA;
+  transition: 0.3s ease;
+}
+
+.why-card h3 {
+  color: #101820;
+  font-size: 18px;
+  line-height: 1.4;
+  margin-bottom: 15px;
+}
+
+.why-card p {
+  color: #626B70;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+  .why-section {
+    padding: 65px 5%;
+  }
+
+  .why-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .why-card {
+    padding: 25px 18px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .why-section {
+    padding: 50px 5%;
+  }
+
+  .why-heading {
+    margin-bottom: 30px;
+  }
+
+  .why-heading span {
+    font-size: 12px;
+  }
+
+  .why-heading h2 {
+    font-size: 27px;
+    margin: 12px 0;
+  }
+
+  .why-heading p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .why-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 15px;
+  }
+
+  .why-card {
+    width: 100%;
+    padding: 22px 20px;
+    border-radius: 13px;
+  }
+
+  .why-card h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+  }
+
+  .why-card p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+  .why-section {
+    padding: 40px 4%;
+  }
+
+  .why-heading h2 {
+    font-size: 24px;
+  }
+
+  .why-card {
+    padding: 20px 16px;
+  }
+}
+</style><style type="text/css" data-vite-dev-id="C:/Users/MR/Desktop/Prompt-Minds-Website/prompt-minds/src/components/Instructors.css">
+/* INSTRUCTORS SECTION */
+
+.instructors-section {
+  width: 100%;
+  padding: 80px 8%;
+  background: #FFFFFF;
+}
+
+.instructors-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* SECTION HEADING */
+
+.instructors-heading {
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.instructors-heading span {
+  color: #08713D;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.instructors-heading h2 {
+  color: #101820;
+  font-size: 36px;
+  line-height: 1.3;
+  margin: 15px 0;
+}
+
+.instructors-heading p {
+  color: #626B70;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* INSTRUCTORS GRID */
+
+.instructors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+/* INSTRUCTOR CARD */
+
+.instructor-card {
+  min-width: 0;
+  background: #FAF9F4;
+  border: 1px solid #E8E8DF;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.instructor-photo {
+  width: 100%;
+  height: 230px;
+  background: #EAF0EA;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  color: #08713D;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.instructor-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 1%;
+  display: block;
+}
+
+.instructor-info {
+  padding: 25px;
+}
+
+.instructor-info h3 {
+  color: #101820;
+  font-size: 20px;
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+
+.instructor-info span {
+  color: #08713D;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.instructor-info p {
+  color: #626B70;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 15px 0;
+}
+
+.instructor-info small {
+  color: #626B70;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+  .instructors-section {
+    padding: 65px 5%;
+  }
+
+  .instructors-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .instructor-info {
+    padding: 22px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .instructors-section {
+    padding: 50px 5%;
+  }
+
+  .instructors-heading {
+    margin-bottom: 30px;
+  }
+
+  .instructors-heading span {
+    font-size: 12px;
+  }
+
+  .instructors-heading h2 {
+    font-size: 27px;
+    margin: 12px 0;
+  }
+
+  .instructors-heading p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .instructors-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  .instructor-card {
+    width: 100%;
+    border-radius: 14px;
+  }
+
+  .instructor-photo {
+    width: 100%;
+    height: 240px;
+  }
+
+  .instructor-photo img {
+    object-fit: cover;
+    object-position: center top;
+  }
+
+  .instructor-info {
+    padding: 20px;
+  }
+
+  .instructor-info h3 {
+    font-size: 19px;
+  }
+
+  .instructor-info p {
+    font-size: 13px;
+    margin: 12px 0;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+  .instructors-section {
+    padding: 40px 4%;
+  }
+
+  .instructors-heading h2 {
+    font-size: 24px;
+  }
+
+  .instructor-photo {
+    height: 210px;
+  }
+
+  .instructor-info {
+    padding: 17px;
+  }
+}
+</style><style type="text/css" data-vite-dev-id="C:/Users/MR/Desktop/Prompt-Minds-Website/prompt-minds/src/components/Pricing.css">
+/* PRICING SECTION */
+
+.pricing-section {
+  width: 100%;
+  padding: 90px 5%;
+  background: #FAF9F4;
+  font-family: Arial, sans-serif;
+}
+
+.pricing-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* SECTION HEADING */
+
+.pricing-heading {
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.pricing-heading span {
+  color: #00866A;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.pricing-heading h2 {
+  font-size: 36px;
+  line-height: 1.3;
+  color: #172B4D;
+  margin: 15px 0;
+}
+
+.pricing-heading p {
+  color: #626B70;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* PRICING GRID */
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  align-items: stretch;
+}
+
+/* PRICING CARD */
+
+.pricing-card {
+  min-width: 0;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 16px;
+  padding: 35px 28px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  transition: 0.3s ease;
+}
+
+.pricing-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.popular-plan {
+  border: 2px solid #00866A;
+  box-shadow: 0 10px 30px rgba(0, 134, 106, 0.10);
+}
+
+.popular-label {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #00866A;
+  color: white;
+  padding: 7px 18px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* PLAN DETAILS */
+
+.pricing-card h3 {
+  color: #172B4D;
+  font-size: 22px;
+  line-height: 1.35;
+  margin-bottom: 20px;
+}
+
+.pricing-price {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 15px;
+}
+
+.pricing-price strong {
+  color: #00866A;
+  font-size: 38px;
+}
+
+.pricing-price span {
+  color: #626B70;
+  font-size: 13px;
+}
+
+.pricing-card > p {
+  color: #626B70;
+  font-size: 14px;
+  line-height: 1.7;
+  min-height: 48px;
+}
+
+.pricing-divider {
+  width: 100%;
+  height: 1px;
+  flex-shrink: 0;
+  background: #E5E7EB;
+  margin: 25px 0;
+}
+
+/* FEATURES LIST */
+
+.pricing-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 30px;
+  flex-grow: 1;
+}
+
+.pricing-card li {
+  color: #485563;
+  font-size: 14px;
+  margin-bottom: 17px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  line-height: 1.5;
+}
+
+.pricing-card li span {
+  color: #00866A;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+/* PRICING BUTTON */
+
+.pricing-button {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #00866A;
+  border-radius: 8px;
+  background: transparent;
+  color: #00866A;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.pricing-button:hover,
+.popular-plan .pricing-button {
+  background: #00866A;
+  color: #FFFFFF;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+  .pricing-section {
+    padding: 70px 5%;
+  }
+
+  .pricing-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .pricing-card {
+    padding: 30px 22px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .pricing-section {
+    padding: 50px 5%;
+  }
+
+  .pricing-heading {
+    margin-bottom: 35px;
+  }
+
+  .pricing-heading span {
+    font-size: 12px;
+  }
+
+  .pricing-heading h2 {
+    font-size: 28px;
+    margin: 12px 0;
+  }
+
+  .pricing-heading p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .pricing-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .pricing-card {
+    width: 100%;
+    padding: 30px 22px;
+    border-radius: 14px;
+  }
+
+  .pricing-card h3 {
+    font-size: 20px;
+  }
+
+  .pricing-price strong {
+    font-size: 34px;
+  }
+
+  .pricing-card > p {
+    font-size: 13px;
+    min-height: auto;
+  }
+
+  .pricing-card li {
+    font-size: 13px;
+    margin-bottom: 14px;
+  }
+
+  .pricing-button {
+    padding: 13px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+  .pricing-section {
+    padding: 40px 4%;
+  }
+
+  .pricing-heading h2 {
+    font-size: 25px;
+  }
+
+  .pricing-card {
+    padding: 27px 18px;
+  }
+
+  .pricing-price strong {
+    font-size: 31px;
+  }
+}
+</style><style type="text/css" data-vite-dev-id="C:/Users/MR/Desktop/Prompt-Minds-Website/prompt-minds/src/components/Blog.css">
+/* BLOG SECTION */
+
+.blog-section {
+  width: 100%;
+  padding: 90px 5%;
+  background: #FAF9F4;
+  font-family: Arial, sans-serif;
+}
+
+.blog-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* SECTION HEADING */
+
+.blog-heading {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.blog-heading span {
+  color: #00866A;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.blog-heading h2 {
+  color: #172B4D;
+  font-size: 36px;
+  line-height: 1.3;
+  margin: 15px 0;
+}
+
+.blog-heading p {
+  color: #626B70;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* BLOG GRID */
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  align-items: stretch;
+}
+
+/* BLOG CARD */
+
+.blog-card {
+  min-width: 0;
+  background: #FFFFFF;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #E8E8E3;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.10);
+}
+
+/* BLOG IMAGE */
+
+.blog-image {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.blog-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.blog-card:hover .blog-image img {
+  transform: scale(1.05);
+}
+
+/* BLOG CONTENT */
+
+.blog-content {
+  flex: 1;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+}
+
+.blog-category {
+  display: inline-block;
+  align-self: flex-start;
+  background: #E0F2EC;
+  color: #00866A;
+  padding: 7px 12px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.blog-content h3 {
+  color: #172B4D;
+  font-size: 20px;
+  line-height: 1.4;
+  margin: 18px 0 12px;
+  min-height: 84px;
+}
+
+.blog-content > p {
+  color: #626B70;
+  font-size: 14px;
+  line-height: 1.7;
+  min-height: 72px;
+}
+
+/* BLOG FOOTER */
+
+.blog-footer {
+  border-top: 1px solid #EEEEEE;
+  margin-top: auto;
+  padding-top: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.blog-footer small {
+  color: #626B70;
+  font-size: 12px;
+}
+
+.blog-footer a {
+  color: #00866A;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.blog-footer a:hover {
+  color: #172B4D;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+  .blog-section {
+    padding: 70px 5%;
+  }
+
+  .blog-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .blog-content {
+    padding: 22px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .blog-section {
+    padding: 50px 5%;
+  }
+
+  .blog-heading {
+    margin-bottom: 35px;
+  }
+
+  .blog-heading span {
+    font-size: 12px;
+  }
+
+  .blog-heading h2 {
+    font-size: 28px;
+    margin: 12px 0;
+  }
+
+  .blog-heading p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .blog-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  .blog-card {
+    width: 100%;
+    border-radius: 14px;
+  }
+
+  .blog-image {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .blog-content {
+    padding: 20px;
+  }
+
+  .blog-content h3 {
+    font-size: 19px;
+    min-height: auto;
+    margin: 15px 0 10px;
+  }
+
+  .blog-content > p {
+    font-size: 13px;
+    min-height: auto;
+  }
+
+  .blog-footer {
+    margin-top: 20px;
+    padding-top: 15px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+  .blog-section {
+    padding: 40px 4%;
+  }
+
+  .blog-heading h2 {
+    font-size: 25px;
+  }
+
+  .blog-content {
+    padding: 17px;
+  }
+
+  .blog-content h3 {
+    font-size: 17px;
+  }
+
+  .blog-footer small {
+    font-size: 11px;
+  }
+}
+</style><style type="text/css" data-vite-dev-id="C:/Users/MR/Desktop/Prompt-Minds-Website/prompt-minds/src/components/Contact.css">
+/* CONTACT SECTION */
+
+.contact-section {
+  width: 100%;
+  padding: 90px 5%;
+  background: #FAF9F4;
+  font-family: Arial, sans-serif;
+}
+
+.contact-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* SECTION HEADING */
+
+.contact-heading {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.contact-heading span {
+  color: #00866A;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.contact-heading h2 {
+  color: #172B4D;
+  font-size: 36px;
+  line-height: 1.3;
+  margin: 15px 0;
+}
+
+.contact-heading p {
+  color: #626B70;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* CONTACT WRAPPER */
+
+.contact-wrapper {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 0.85fr 1.5fr;
+  background: #FFFFFF;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.06);
+}
+
+/* CONTACT INFORMATION */
+
+.contact-info {
+  min-width: 0;
+  background: #07543F;
+  padding: 45px 35px;
+  color: #FFFFFF;
+}
+
+.contact-info h3,
+.contact-form-area h3 {
+  font-size: 23px;
+  line-height: 1.35;
+  margin: 0 0 15px;
+}
+
+.contact-info > p {
+  color: #D5E9E1;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 35px;
+}
+
+.contact-detail {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 28px;
+  min-width: 0;
+}
+
+.contact-icon {
+  width: 45px;
+  height: 45px;
+  min-width: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.14);
+  font-size: 21px;
+}
+
+.contact-detail strong {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.contact-detail span {
+  display: block;
+  color: #D5E9E1;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+/* SOCIAL LINKS */
+
+.contact-socials {
+  margin-top: 45px;
+}
+
+.contact-socials h4 {
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.social-links a {
+  color: #FFFFFF;
+  font-size: 12px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  color: #F4C94E;
+}
+
+/* CONTACT FORM */
+
+.contact-form-area {
+  min-width: 0;
+  padding: 45px;
+}
+
+.contact-form-area h3 {
+  color: #172B4D;
+  margin-bottom: 30px;
+}
+
+.contact-input-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.contact-field {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 22px;
+}
+
+.contact-field label {
+  color: #172B4D;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.contact-field input,
+.contact-field textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 14px 15px;
+  border: 1px solid #E0E5E2;
+  border-radius: 8px;
+  outline: none;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: #172B4D;
+  background: #FCFCFA;
+  transition: 0.3s;
+}
+
+.contact-field input:focus,
+.contact-field textarea:focus {
+  border-color: #00866A;
+  box-shadow: 0 0 0 3px rgba(0, 134, 106, 0.08);
+}
+
+.contact-field textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+.contact-submit {
+  padding: 15px 25px;
+  border: none;
+  border-radius: 8px;
+  background: #00866A;
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-submit:hover {
+  background: #07543F;
+  transform: translateY(-2px);
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+  .contact-section {
+    padding: 70px 5%;
+  }
+
+  .contact-wrapper {
+    grid-template-columns: 1fr 1.5fr;
+  }
+
+  .contact-info {
+    padding: 35px 25px;
+  }
+
+  .contact-form-area {
+    padding: 35px 25px;
+  }
+}
+
+/* SMALL TABLET */
+
+@media (max-width: 850px) {
+  .contact-wrapper {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .contact-input-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .contact-section {
+    padding: 50px 5%;
+  }
+
+  .contact-heading {
+    margin-bottom: 35px;
+  }
+
+  .contact-heading span {
+    font-size: 12px;
+  }
+
+  .contact-heading h2 {
+    font-size: 28px;
+    margin: 12px 0;
+  }
+
+  .contact-heading p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .contact-wrapper {
+    border-radius: 14px;
+  }
+
+  .contact-info {
+    padding: 30px 22px;
+  }
+
+  .contact-info h3,
+  .contact-form-area h3 {
+    font-size: 21px;
+  }
+
+  .contact-info > p {
+    font-size: 13px;
+    margin-bottom: 28px;
+  }
+
+  .contact-detail {
+    gap: 12px;
+    margin-bottom: 22px;
+  }
+
+  .contact-icon {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    font-size: 19px;
+  }
+
+  .contact-socials {
+    margin-top: 32px;
+  }
+
+  .contact-form-area {
+    padding: 30px 22px;
+  }
+
+  .contact-form-area h3 {
+    margin-bottom: 22px;
+  }
+
+  .contact-field {
+    margin-bottom: 18px;
+  }
+
+  .contact-field input,
+  .contact-field textarea {
+    padding: 13px;
+    font-size: 14px;
+  }
+
+  .contact-submit {
+    width: 100%;
+    padding: 14px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+  .contact-section {
+    padding: 40px 4%;
+  }
+
+  .contact-info,
+  .contact-form-area {
+    padding: 25px 17px;
+  }
+
+  .contact-heading h2 {
+    font-size: 25px;
+  }
+}
+</style><style type="text/css" data-vite-dev-id="C:/Users/MR/Desktop/Prompt-Minds-Website/prompt-minds/src/components/Footer.css">
+/* FOOTER SECTION */
+
+.footer-section {
+  width: 100%;
+  background: #07543F;
+  color: #FFFFFF;
+  padding: 75px 5% 0;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* FOOTER GRID */
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.2fr 1.2fr;
+  gap: 45px;
+  padding-bottom: 55px;
+}
+
+/* BRAND */
+
+.footer-brand {
+  min-width: 0;
+}
+
+.footer-brand h2 {
+  font-size: 29px;
+  margin: 0 0 20px;
+  color: #FFFFFF;
+}
+
+.footer-brand h2 span {
+  color: #16B58D;
+}
+
+.footer-brand > p {
+  color: #C1CDD7;
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 300px;
+  margin-bottom: 25px;
+}
+
+/* SOCIAL LINKS */
+
+.footer-socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.footer-socials a {
+  color: #16B58D;
+  font-size: 13px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-socials a:hover {
+  color: #FFFFFF;
+}
+
+/* FOOTER COLUMNS */
+
+.footer-column {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.footer-column h3 {
+  font-size: 17px;
+  color: #FFFFFF;
+  margin: 5px 0 10px;
+}
+
+.footer-column > a {
+  color: #C1CDD7;
+  font-size: 13px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-column > a:hover {
+  color: #16B58D;
+  padding-left: 5px;
+}
+
+/* FOOTER CONTACT */
+
+.footer-contact p {
+  color: #C1CDD7;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* FOOTER BOTTOM */
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  min-height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.footer-bottom p {
+  color: #AAB8C5;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+  .footer-section {
+    padding: 65px 5% 0;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .footer-section {
+    padding: 50px 6% 0;
+  }
+
+  .footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+    padding-bottom: 35px;
+  }
+
+  .footer-brand h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+  }
+
+  .footer-brand > p {
+    font-size: 13px;
+    margin-bottom: 20px;
+  }
+
+  .footer-column {
+    gap: 13px;
+  }
+
+  .footer-column h3 {
+    font-size: 16px;
+    margin-bottom: 7px;
+  }
+
+  .footer-column > a,
+  .footer-contact p {
+    font-size: 13px;
+  }
+
+  .footer-bottom {
+    min-height: auto;
+    padding: 20px 0;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .footer-bottom p {
+    font-size: 11px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+  .footer-section {
+    padding: 40px 5% 0;
+  }
+
+  .footer-grid {
+    gap: 28px;
+  }
+
+  .footer-brand h2 {
+    font-size: 24px;
+  }
+}
+</style></head>
+  <body>
+    <div id="root"><header class="navbar"><a href="http://localhost:5173/#home" class="logo"><div class="logo-icon">🎓</div><div class="logo-text"><h2>Prompt Minds</h2><span>Learn · Build · Grow</span></div></a><nav class="nav-links "><a href="http://localhost:5173/#home" class="">Home</a><div class="nav-dropdown"><a href="http://localhost:5173/#courses" class="dropdown-toggle ">Courses</a><button type="button" class="dropdown-arrow" aria-label="Show courses" aria-expanded="false">⌄</button><div class="dropdown-menu "><a href="http://localhost:5173/#web-development">Web Development</a><a href="http://localhost:5173/#artificial-intelligence">Artificial Intelligence</a><a href="http://localhost:5173/#graphic-design">Graphic Designing</a><a href="http://localhost:5173/#digital-marketing">Digital Marketing</a><a href="http://localhost:5173/#business">Business &amp; Freelancing</a></div></div><a href="http://localhost:5173/#about" class="">About</a><a href="http://localhost:5173/#instructors" class="">Instructors</a><a href="http://localhost:5173/#pricing" class="active">Pricing</a><a href="http://localhost:5173/#blog" class="">Blog</a><a href="http://localhost:5173/#contact" class="">Contact</a></nav><div class="nav-actions"><div class="search-wrapper"><button class="search-btn" aria-label="Toggle course search" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"></circle><path d="M16 16L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg></button></div><a href="http://localhost:5173/#courses" class="start-btn">Start Learning <span>→</span></a><button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button></div></header><div class="navbar-spacer"></div><section class="hero" id="home"><div class="hero-content"><span class="hero-tag">🚀 Your Future Starts Here</span><h1>Learn Today,<br><span>Build Tomorrow</span></h1><p>Join our modern e-learning platform and unlock in-demand skills like Web Development, AI, and more — from anywhere, anytime.</p><div class="hero-buttons"><a href="http://localhost:5173/#courses" class="hero-btn-primary">Explore Courses <span>→</span></a><a href="http://localhost:5173/#video" class="hero-btn-secondary"><span>▷</span> Watch Video</a></div></div><div class="hero-image"><img alt="Girl student learning on laptop" src="./prompt-minds_files/girl-student.png"></div></section><section class="benefits-section"><div class="benefits-container"><div class="benefit-card"><div class="benefit-icon">🚀</div><h3>Lifetime Access</h3><p>Learn Anytime</p></div><div class="benefit-card"><div class="benefit-icon">🎓</div><h3>Certificates</h3><p>Boost Your Career</p></div><div class="benefit-card"><div class="benefit-icon">🎧</div><h3>Expert Support</h3><p>Always Here</p></div><div class="benefit-card"><div class="benefit-icon">👥</div><h3>Active Community</h3><p>Learn Together</p></div><div class="benefit-card"><div class="benefit-icon">⭐</div><h3>Beginner Friendly</h3><p>No Prior Experience</p></div></div></section><section class="courses-section" id="courses"><div class="courses-heading"><span>OUR COURSES</span><h2>Explore Our Popular Courses</h2><p>Learn in-demand skills and take the next step towards your future.</p></div><div class="courses-container"><div class="course-card"><div class="course-icon">💻</div><span class="course-category">Development</span><h3>Web Development</h3><p>Learn to build modern websites and web applications.</p><a href="http://localhost:5173/#contact" class="course-btn">View Course →</a></div><div class="course-card"><div class="course-icon">🤖</div><span class="course-category">Artificial Intelligence</span><h3>AI &amp; Agentic AI</h3><p>Explore AI tools and learn how to use them effectively.</p><a href="http://localhost:5173/#contact" class="course-btn">View Course →</a></div><div class="course-card"><div class="course-icon">🎨</div><span class="course-category">Creative Skills</span><h3>Graphic Designing</h3><p>Master creative design skills for digital and print media.</p><a href="http://localhost:5173/#contact" class="course-btn">View Course →</a></div><div class="course-card"><div class="course-icon">📱</div><span class="course-category">Marketing</span><h3>Digital Marketing</h3><p>Learn social media marketing and online promotion.</p><a href="http://localhost:5173/#contact" class="course-btn">View Course →</a></div><div class="course-card"><div class="course-icon">🚀</div><span class="course-category">Business</span><h3>Business &amp; Freelancing</h3><p>Develop practical skills to start your online career.</p><a href="http://localhost:5173/#contact" class="course-btn">View Course →</a></div></div></section><section class="about-section" id="about"><div class="about-container"><div class="about-content"><span class="about-label">ABOUT PROMPT MINDS</span><h2>Empowering Minds Through<span> Digital Learning</span></h2><p>Prompt Minds is an online learning platform dedicated to helping students develop practical skills, explore new opportunities, and build a successful future through quality education.</p><p>Our goal is to make learning simple, accessible, and practical for everyone. We focus on skill development, creativity, and real-world knowledge.</p><button class="about-button">Discover More</button></div><div class="about-image"><img alt="Student learning online" class="about-photo" src="./prompt-minds_files/about-student.png"></div></div></section><section class="why-section" id="why-choose-us"><div class="why-container"><div class="why-heading"><span>WHY CHOOSE US</span><h2>Why Learn With Prompt Minds?</h2><p>We provide the knowledge, skills, and guidance you need to move forward with confidence.</p></div><div class="why-grid"><div class="why-card"><h3>Expert Instructors</h3><p>Learn from experienced instructors who guide you throughout your learning journey.</p></div><div class="why-card"><h3>Practical Learning</h3><p>Develop real-world skills through practical lessons and hands-on projects.</p></div><div class="why-card"><h3>Flexible Learning</h3><p>Learn at your own pace with a flexible and convenient learning experience.</p></div><div class="why-card"><h3>Career Growth</h3><p>Build valuable skills and prepare yourself for better career opportunities.</p></div></div></div></section><section class="instructors-section" id="instructors"><div class="instructors-container"><div class="instructors-heading"><span>MEET OUR TEAM</span><h2>Learn From Our Expert Instructors</h2><p>Meet the people who are passionate about sharing knowledge and helping you grow.</p></div><div class="instructors-grid"><div class="instructor-card"><div class="instructor-photo"><img alt="John Smith" src="./prompt-minds_files/instructor-web.png"></div><div class="instructor-info"><h3>John Smith</h3><span>Web Development Instructor</span><p>Helping students build practical web development skills.</p><small><strong>Expertise:</strong> Web Development, React &amp; JavaScript</small></div></div><div class="instructor-card"><div class="instructor-photo"><img alt="Sarah Johnson" src="./prompt-minds_files/instructor-ai.png"></div><div class="instructor-info"><h3>Sarah Johnson</h3><span>AI &amp; Technology Instructor</span><p>Making modern AI technology easy to understand.</p><small><strong>Expertise:</strong> Artificial Intelligence &amp; Prompt Engineering</small></div></div><div class="instructor-card"><div class="instructor-photo"><img alt="Michael Brown" src="./prompt-minds_files/instructor-design.png"></div><div class="instructor-info"><h3>Michael Brown</h3><span>Graphic Design Instructor</span><p>Teaching creative skills for real-world projects.</p><small><strong>Expertise:</strong> Graphic Design, Photoshop &amp; Illustrator</small></div></div></div></div></section><section class="pricing-section" id="pricing"><div class="pricing-container"><div class="pricing-heading"><span>OUR PRICING</span><h2>Choose the Right Plan for You</h2><p>Invest in your future with flexible learning plans designed to help you succeed.</p></div><div class="pricing-grid"><div class="pricing-card "><h3>Basic</h3><div class="pricing-price"><strong>$29</strong><span>/ course</span></div><p>Perfect for beginners starting their learning journey.</p><div class="pricing-divider"></div><ul><li><span>✓</span> Complete Course Access</li><li><span>✓</span> Recorded Video Lessons</li><li><span>✓</span> Learning Resources</li><li><span>✓</span> Certificate of Completion</li></ul><button class="pricing-button">Get Started</button></div><div class="pricing-card popular-plan"><div class="popular-label">MOST POPULAR</div><h3>Professional</h3><div class="pricing-price"><strong>$49</strong><span>/ course</span></div><p>For learners who want to build professional skills.</p><div class="pricing-divider"></div><ul><li><span>✓</span> Everything in Basic</li><li><span>✓</span> Live Learning Sessions</li><li><span>✓</span> Practical Projects</li><li><span>✓</span> Instructor Support</li><li><span>✓</span> Certificate of Completion</li></ul><button class="pricing-button">Get Started</button></div><div class="pricing-card "><h3>Premium</h3><div class="pricing-price"><strong>$79</strong><span>/ course</span></div><p>Advanced learning with personalized guidance.</p><div class="pricing-divider"></div><ul><li><span>✓</span> Everything in Professional</li><li><span>✓</span> One-to-One Mentorship</li><li><span>✓</span> Advanced Projects</li><li><span>✓</span> Priority Support</li><li><span>✓</span> Career Guidance</li></ul><button class="pricing-button">Get Started</button></div></div></div></section><section class="blog-section" id="blog"><div class="blog-container"><div class="blog-heading"><span>OUR BLOG</span><h2>Explore Our Latest Insights</h2><p>Discover helpful articles, expert tips and learning resources to grow your skills.</p></div><div class="blog-grid"><article class="blog-card"><div class="blog-image"><img alt="5 Essential Skills Every Beginner Web Developer Should Learn" src="./prompt-minds_files/blog-web.png"></div><div class="blog-content"><span class="blog-category">WEB DEVELOPMENT</span><h3>5 Essential Skills Every Beginner Web Developer Should Learn</h3><p>Discover the most important skills you need to start your journey in web development.</p><div class="blog-footer"><small>December 10, 2026</small><a href="http://localhost:5173/#blog">Read More →</a></div></div></article><article class="blog-card"><div class="blog-image"><img alt="How AI Is Changing the Future of Education" src="./prompt-minds_files/blog-ai.png"></div><div class="blog-content"><span class="blog-category">ARTIFICIAL INTELLIGENCE</span><h3>How AI Is Changing the Future of Education</h3><p>Explore how artificial intelligence is transforming modern learning experiences.</p><div class="blog-footer"><small>December 12, 2026</small><a href="http://localhost:5173/#blog">Read More →</a></div></div></article><article class="blog-card"><div class="blog-image"><img alt="7 Design Principles Every Beginner Should Know" src="./prompt-minds_files/blog-design.png"></div><div class="blog-content"><span class="blog-category">GRAPHIC DESIGN</span><h3>7 Design Principles Every Beginner Should Know</h3><p>Learn the fundamental design principles that make creative work look professional.</p><div class="blog-footer"><small>December 15, 2026</small><a href="http://localhost:5173/#blog">Read More →</a></div></div></article></div></div></section><section class="contact-section" id="contact"><div class="contact-container"><div class="contact-heading"><span>GET IN TOUCH</span><h2>Let's Start a Conversation</h2><p>Have questions or need guidance? We are here to help you take the next step in your learning journey.</p></div><div class="contact-wrapper"><div class="contact-info"><h3>Contact Information</h3><p>Reach out to us. Our team will be happy to answer your questions.</p><div class="contact-detail"><div class="contact-icon">✉</div><div><strong>Email Us</strong><span>info@promptminds.com</span></div></div><div class="contact-detail"><div class="contact-icon">☎</div><div><strong>Call Us</strong><span>+92 300 0000000</span></div></div><div class="contact-detail"><div class="contact-icon">⌖</div><div><strong>Our Location</strong><span>Pakistan</span></div></div><div class="contact-socials"><h4>Follow Us</h4><div class="social-links"><a href="http://localhost:5173/#contact">Facebook</a><a href="http://localhost:5173/#contact">Instagram</a><a href="http://localhost:5173/#contact">LinkedIn</a></div></div></div><div class="contact-form-area"><h3>Send Us a Message</h3><form class="contact-form"><div class="contact-input-row"><div class="contact-field"><label for="contact-name">Your Name</label><input id="contact-name" placeholder="Enter your name" required="" type="text"></div><div class="contact-field"><label for="contact-email">Email Address</label><input id="contact-email" placeholder="Enter your email" required="" type="email"></div></div><div class="contact-field"><label for="contact-subject">Subject</label><input id="contact-subject" placeholder="What is your message about?" required="" type="text"></div><div class="contact-field"><label for="contact-message">Your Message</label><textarea id="contact-message" rows="5" placeholder="Write your message here..." required=""></textarea></div><button type="submit" class="contact-submit">Send Message →</button></form></div></div></div></section><footer class="footer-section"><div class="footer-container"><div class="footer-grid"><div class="footer-brand"><h2>Prompt <span>Minds</span></h2><p>Empowering learners with practical skills, modern technology and quality education to build a brighter future.</p><div class="footer-socials"><a href="http://localhost:5173/#footer">Facebook</a><a href="http://localhost:5173/#footer">Instagram</a><a href="http://localhost:5173/#footer">LinkedIn</a></div></div><div class="footer-column"><h3>Quick Links</h3><a href="http://localhost:5173/">Home</a><a href="http://localhost:5173/#about">About Us</a><a href="http://localhost:5173/#courses">Our Courses</a><a href="http://localhost:5173/#instructors">Instructors</a><a href="http://localhost:5173/#blog">Blog</a><a href="http://localhost:5173/#contact">Contact</a></div><div class="footer-column"><h3>Our Courses</h3><a href="http://localhost:5173/courses/web-development">Web Development</a><a href="http://localhost:5173/#courses">Artificial Intelligence</a><a href="http://localhost:5173/#courses">Graphic Designing</a><a href="http://localhost:5173/#courses">Digital Marketing</a><a href="http://localhost:5173/#courses">Business &amp; Freelancing</a></div><div class="footer-column footer-contact"><h3>Contact Us</h3><p>✉ info@promptminds.com</p><p>☎ +92 300 0000000</p><p>⌖ Pakistan</p></div></div><div class="footer-bottom"><p>© 2026 Prompt Minds. All Rights Reserved.</p><p>Designed with ♥ for Learners</p></div></div></footer></div>
+    <script type="module" src="./prompt-minds_files/main.jsx"></script>
+  
+
+</body></html>

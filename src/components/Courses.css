@@ -10,9 +10,10 @@
 /* SECTION HEADING */
 
 .courses-heading {
-  text-align: center;
+  width: 100%;
   max-width: 650px;
   margin: 0 auto 45px;
+  text-align: center;
 }
 
 .courses-heading > span {
@@ -24,30 +25,33 @@
 
 .courses-heading h2 {
   color: #101820;
-  font-size: 38px;
+  font-size: clamp(28px, 3vw, 38px);
   font-weight: 800;
+  line-height: 1.2;
   margin: 12px 0;
 }
 
 .courses-heading p {
   color: #68716b;
   font-size: 15px;
-  line-height: 1.6;
+  line-height: 1.7;
 }
 
 /* COURSES GRID */
 
 .courses-container {
+  width: 100%;
   max-width: 1200px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 25px;
 }
 
 /* COURSE CARD */
 
 .course-card {
+  min-width: 0;
   background: #f8f7ef;
   border: 1px solid #e9e9df;
   border-radius: 16px;
@@ -60,6 +64,7 @@
 .course-icon {
   width: 55px;
   height: 55px;
+  flex-shrink: 0;
   background: #e4edcf;
   border-radius: 12px;
   display: flex;
@@ -80,6 +85,7 @@
   color: #101820;
   font-size: 20px;
   font-weight: 700;
+  line-height: 1.35;
   margin-bottom: 12px;
 }
 
@@ -100,13 +106,28 @@
   text-decoration: none;
   font-size: 13px;
   font-weight: 600;
+  transition: 0.3s ease;
 }
 
-/* TABLET */
+.course-btn:hover {
+  background: #08713d;
+  transform: translateY(-2px);
+}
 
-@media (max-width: 900px) {
+/* SMALL DESKTOP & TABLET */
+
+@media (max-width: 1024px) {
+  .courses-section {
+    padding: 65px 5%;
+  }
+
   .courses-container {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .course-card {
+    padding: 24px;
   }
 }
 
@@ -114,14 +135,62 @@
 
 @media (max-width: 600px) {
   .courses-section {
-    padding: 55px 5%;
+    padding: 50px 5%;
+  }
+
+  .courses-heading {
+    margin-bottom: 30px;
   }
 
   .courses-heading h2 {
-    font-size: 29px;
+    font-size: 28px;
+  }
+
+  .courses-heading p {
+    font-size: 13px;
+    line-height: 1.6;
   }
 
   .courses-container {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .course-card {
+    width: 100%;
+    padding: 22px;
+    border-radius: 14px;
+  }
+
+  .course-icon {
+    width: 48px;
+    height: 48px;
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+
+  .course-card h3 {
+    font-size: 18px;
+  }
+
+  .course-card p {
+    font-size: 13px;
+    margin-bottom: 18px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+  .courses-section {
+    padding: 40px 4%;
+  }
+
+  .courses-heading h2 {
+    font-size: 25px;
+  }
+
+  .course-card {
+    padding: 18px;
   }
 }

@@ -1,23 +1,68 @@
 
+/* Global Reset */
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+  width: 100%;
+}
+
 body {
+  width: 100%;
+  min-width: 320px;
   background: #FAF9F4;
   color: #101820;
   font-family: Arial, sans-serif;
+  overflow-x: hidden;
 }
 
-html {
-  scroll-behavior: smooth;
+/* Responsive Media */
+
+img {
+  max-width: 100%;
+  height: auto;
 }
-html {
-  scroll-behavior: smooth;
-}
+
+/* Common Section Settings */
 
 section {
+  width: 100%;
   scroll-margin-top: 90px;
+}
+
+/* Form Elements */
+
+input,
+textarea,
+button,
+select {
+  font: inherit;
+  max-width: 100%;
+}
+
+/* Responsive Typography */
+
+h1,
+h2,
+h3,
+p {
+  overflow-wrap: break-word;
+}
+
+/* Mobile Adjustments */
+
+@media (max-width: 600px) {
+  html {
+    scroll-padding-top: 75px;
+  }
+
+  section {
+    scroll-margin-top: 75px;
+  }
 }
