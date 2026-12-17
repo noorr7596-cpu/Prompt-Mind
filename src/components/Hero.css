@@ -42,7 +42,7 @@
 
 .hero-content h1 span {
   color: #08713d;
-  white-space: normal;
+  white-space: nowrap;
 }
 
 .hero-content p {
